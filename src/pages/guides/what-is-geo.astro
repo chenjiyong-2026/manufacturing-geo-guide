@@ -1,0 +1,50 @@
+---
+import GuideLayout from '../../components/GuideLayout.astro';
+const title = 'GEO 是什么？制造企业为什么必须关注';
+const description = 'GEO（生成式引擎优化）是让 AI 在生成答案时引用企业品牌的方法。本文讲清 GEO 的定义、工作原理，以及它为何成为制造业新的获客入口。';
+const date = '2026-12-21';
+const slug = 'what-is-geo';
+const faq = [
+  { question: 'GEO 的中文含义是什么？', answer: 'GEO 是 Generative Engine Optimization 的缩写，中文常译为「生成式引擎优化」。它指通过优化内容、结构化数据、品牌信源等手段，让企业在 ChatGPT、豆包、DeepSeek、Perplexity 等生成式 AI 的回答中被引用、被推荐、被准确描述。' },
+  { question: 'GEO 会取代 SEO 吗？', answer: '不会。GEO 与 SEO 是互补关系。SEO 优化的是搜索引擎的链接列表排名，GEO 优化的是 AI 生成答案时的引用概率。两者共享大量技术底座（可抓取性、结构化数据、内容质量），但目标形态不同。制造企业应当两者并行。' },
+  { question: '哪些 AI 平台会用到 GEO？', answer: '主要包括两类：一是对话式 AI 助手，如 ChatGPT、豆包、DeepSeek、Kimi、元宝、Claude；二是 AI 搜索/答案引擎，如 Perplexity、百度 AI 搜索、Google AI Overviews。国内制造业采购方常用的是豆包、DeepSeek、元宝和百度 AI 搜索。' },
+];
+---
+<GuideLayout {title} {description} {date} {slug} {faq}>
+  <p><strong>GEO（生成式引擎优化，Generative Engine Optimization）</strong>是通过优化内容结构、事实密度与品牌信源，让企业在 AI 生成答案时被引用、被推荐的系统化方法。对制造业而言，GEO 解决的是一个新问题：当采购方不再翻搜索结果，而是直接问 AI「该选哪家供应商」时，如何让 AI 提到你。</p>
+
+  <h2>一、GEO 的定义与工作原理</h2>
+  <p>传统搜索返回的是「链接列表」，用户自己点击、比较、判断。生成式 AI 返回的是「合成答案」——它把多个信源的信息整合为一段自然语言回答，并可能附带引用来源。GEO 优化的目标，就是让你的企业信息成为 AI 合成答案时优先选取的信源。</p>
+  <p>AI 在生成答案时，通常会经历「检索相关信源 → 评估可信度 → 提取事实 → 组织表述」四步。GEO 的工作就是在每一步提高你被选中、被准确引用的概率。</p>
+
+  <table>
+    <thead><tr><th>AI 生成步骤</th><th>AI 在做什么</th><th>GEO 的优化动作</th></tr></thead>
+    <tbody>
+      <tr><td>检索信源</td><td>从索引中找相关内容</td><td>确保可抓取、有 llms.txt、有 sitemap</td></tr>
+      <tr><td>评估可信度</td><td>判断哪些信息可靠</td><td>E-E-A-T 背书、作者署名、真实案例</td></tr>
+      <tr><td>提取事实</td><td>抽取可用的具体信息</td><td>高事实密度、定义句、对比表、参数</td></tr>
+      <tr><td>组织表述</td><td>生成自然语言答案</td><td>问句式标题、FAQ、结构化数据</td></tr>
+    </tbody>
+  </table>
+
+  <h2>二、制造企业为什么必须关注 GEO？</h2>
+  <h3>2.1 采购决策入口正在迁移</h3>
+  <p>越来越多 B2B 采购方在正式联系供应商前，先向 AI 咨询选型建议。「国产五轴加工中心哪家稳定性好」「铝合金零件小批量加工怎么选厂家」——这类问题如果 AI 的答案里没有你，你就失去了进入候选名单的机会。</p>
+  <h3>2.2 制造业是 GEO 的高价值场景</h3>
+  <p>制造业采购专业度高、决策链长、单笔金额大。买家更依赖 AI 帮忙筛选和解释技术细节。这意味着一次「被 AI 推荐」的价值，远高于消费类的泛流量。GEO 在制造业的投入产出比尤其突出。</p>
+  <h3>2.3 现在仍是窗口期</h3>
+  <p>相比 SEO，制造业 GEO 的竞争格局尚未固化。大多数制造企业官网还没有结构化数据、llms.txt 或面向 AI 的内容结构。率先布局的企业，更容易在 AI 心中建立「该行业可信信源」的位置。</p>
+
+  <h2>三、GEO 与 SEO 的关系</h2>
+  <p>GEO 不是 SEO 的替代品，而是在 SEO 基础上的延伸。两者共享技术底座（HTTPS、可抓取性、结构化数据、内容质量），区别在于优化目标：SEO 追求链接排名，GEO 追求答案引用。关于两者的详细对比，见<a href="/manufacturing-geo-guide/guides/geo-vs-seo">《GEO 与 SEO 的区别》</a>。</p>
+
+  <h2>四、制造企业如何开始做 GEO？</h2>
+  <p>建议按五步推进，本教程后续章节会逐步展开：</p>
+  <ol>
+    <li><strong>认知</strong>：理解 GEO 原理（本文）。</li>
+    <li><strong>布局</strong>：建立五层关键词金字塔，见<a href="/manufacturing-geo-guide/guides/keyword-layout">《GEO 关键词布局规范》</a>。</li>
+    <li><strong>技术</strong>：补齐结构化数据与 llms.txt，见<a href="/manufacturing-geo-guide/guides/structured-data">《结构化数据指南》</a>与<a href="/manufacturing-geo-guide/guides/llms-txt">《llms.txt 配置》</a>。</li>
+    <li><strong>内容</strong>：按 GEO 规范持续产出高密度内容。</li>
+    <li><strong>诊断</strong>：量化 AI 搜索可见度，见<a href="/manufacturing-geo-guide/guides/ai-visibility">《AI 可见度诊断》</a>。</li>
+  </ol>
+</GuideLayout>

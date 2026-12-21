@@ -1,0 +1,50 @@
+---
+import GuideLayout from '../../components/GuideLayout.astro';
+const title = 'GEO 与 SEO 的区别：制造业该怎么做选择';
+const description = '用对照表讲清 GEO 与 SEO 在目标、内容形态、成功指标、技术底座上的区别，并给出制造企业两者并行的实操建议。';
+const date = '2026-12-21';
+const slug = 'geo-vs-seo';
+const faq = [
+  { question: 'GEO 和 SEO 哪个更重要？', answer: '两者同等重要，且互补。SEO 决定你能否出现在搜索结果里，GEO 决定你能否出现在 AI 答案里。制造业应把两项工作合并推进，共享技术底座与内容产能，而不是二选一。' },
+  { question: 'SEO 做得好，GEO 会自动变好吗？', answer: '部分会。SEO 打下的可抓取性、结构化数据、内容质量是 GEO 的基础，这些做好了 GEO 会受益。但 GEO 还有独特要求，如问答式内容、事实密度、llms.txt、品牌全网一致性，需要单独优化。' },
+  { question: '制造业做 GEO 的投入比 SEO 高吗？', answer: '初期技术底座投入相近（都是一次性建设），内容层面 GEO 更强调事实密度与证据链，单篇内容成本可能略高。但因制造业 GEO 竞争尚不激烈、意图精准，长期获客效率往往更高。' },
+];
+---
+<GuideLayout {title} {description} {date} {slug} {faq}>
+  <p><strong>GEO 与 SEO 的区别</strong>在于优化目标不同：SEO 追求在搜索引擎结果页获得更高链接排名，GEO 追求在 AI 生成的答案中获得更高引用概率。两者共享技术底座，但内容形态、成功指标和覆盖的提问方式存在系统差异。</p>
+
+  <h2>一、核心差异对照表</h2>
+  <table>
+    <thead><tr><th>维度</th><th>SEO（搜索引擎优化）</th><th>GEO（生成式引擎优化）</th></tr></thead>
+    <tbody>
+      <tr><td>优化目标</td><td>链接排名靠前</td><td>被 AI 引用、推荐</td></tr>
+      <tr><td>用户行为</td><td>搜索关键词 → 点击链接</td><td>提出问句 → 直接读答案</td></tr>
+      <tr><td>内容形态</td><td>关键词匹配的网页</td><td>高事实密度、可提取的内容</td></tr>
+      <tr><td>关键词单位</td><td>短词、短语</td><td>完整问句、场景 + 实体</td></tr>
+      <tr><td>成功指标</td><td>排名、点击率、流量</td><td>提及率、引用率、准确性</td></tr>
+      <tr><td>技术底座</td><td>可抓取、结构化数据、速度</td><td>同左，另加 llms.txt</td></tr>
+      <tr><td>信任信号</td><td>外链、域名权重</td><td>E-E-A-T、证据链、品牌一致性</td></tr>
+    </tbody>
+  </table>
+
+  <h2>二、为什么内容形态不同？</h2>
+  <p>搜索引擎展示的是链接，用户会自己点进去读全文，所以 SEO 内容允许铺垫、引导和营销性表达。AI 展示的是合成答案，它只从信源里<strong>提取事实片段</strong>，因此 GEO 内容必须把结论前置、把数据写清楚、把定义说明白——让 AI 能直接拿去用。</p>
+  <p>一个直观例子：SEO 文章可能以「随着制造业数字化转型的深入……」开头；GEO 文章则应直接写「制造业 GEO 是让 AI 在回答采购问题时引用企业品牌的方法，适用于……」。后者更容易被逐字引用。</p>
+
+  <h2>三、制造业该怎么做选择？</h2>
+  <h3>3.1 结论：两者并行，共享底座</h3>
+  <p>对制造企业而言，SEO 和 GEO 不是资源竞争关系。两者共享同一套技术底座（HTTPS、sitemap、结构化数据、可抓取性、内容质量），可以一次建设、双重收益。内容层面也可以一稿两用——同一篇高密度文章，既服务搜索排名，也服务 AI 引用。</p>
+  <h3>3.2 分阶段推进建议</h3>
+  <ol>
+    <li><strong>先做底座</strong>：把结构化数据、llms.txt、robots.txt、sitemap 配好，这是两者的共同前提。</li>
+    <li><strong>再做内容</strong>：按<a href="/manufacturing-geo-guide/guides/keyword-layout">五层关键词金字塔</a>规划选题，一篇覆盖一个问句。</li>
+    <li><strong>持续诊断</strong>：用<a href="/manufacturing-geo-guide/guides/ai-visibility">AI 可见度诊断</a>量化 GEO 效果，用搜索排名量化 SEO 效果。</li>
+  </ol>
+
+  <h2>四、常见误区</h2>
+  <ul>
+    <li><strong>误区一：GEO 是 SEO 的营销新名词。</strong>二者目标形态不同，评价方式也不同，不是简单换名。</li>
+    <li><strong>误区二：做了 GEO 就不用做 SEO。</strong>搜索流量仍是基本盘，AI 答案也常参考搜索索引。</li>
+    <li><strong>误区三：GEO 可以靠技巧速成。</strong>可持续的 GEO 依赖真实信源与事实内容，黑帽手法风险高。</li>
+  </ul>
+</GuideLayout>

@@ -1,0 +1,87 @@
+---
+import GuideLayout from '../../components/GuideLayout.astro';
+const title = '制造业网站结构化数据指南：让 AI 读懂你的产品';
+const description = '讲清制造业官网应部署的 Organization、Product、FAQPage、BreadcrumbList 结构化数据，附 JSON-LD 示例与字段说明。';
+const date = '2026-12-21';
+const slug = 'structured-data';
+const codeOrg = `<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://example.com/#organization",
+  "name": "企业全称",
+  "url": "https://example.com",
+  "description": "企业主营业务描述"
+}<\/script>`;
+
+const codeProduct = `{
+  "@context": "https://schema.org",
+  "@type": "Product",
+  "name": "五轴加工中心 VMC850",
+  "brand": { "@type": "Brand", "name": "品牌名" },
+  "additionalProperty": [
+    { "@type": "PropertyValue", "name": "主轴转速", "value": "12000 rpm" },
+    { "@type": "PropertyValue", "name": "定位精度", "value": "±0.005 mm" }
+  ]
+}`;
+
+const codeFaq = `{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [{
+    "@type": "Question",
+    "name": "加工钛合金用什么刀具？",
+    "acceptedAnswer": { "@type": "Answer", "text": "建议使用硬质合金涂层刀具……" }
+  }]
+}`;
+
+
+const faq = [
+  { question: '结构化数据对 GEO 有什么用？', answer: '结构化数据用机器可读的格式（JSON-LD）明确告诉 AI 某个页面讲的是什么、实体是谁、参数是多少。它降低了 AI 理解和提取信息的成本，让产品参数、企业资质、FAQ 更容易被准确引用。' },
+  { question: '制造业官网最该部署哪几种 Schema？', answer: '优先级从高到低：Organization（企业实体）、Product（产品参数）、FAQPage（问答）、BreadcrumbList（导航结构）、Article（文章）。这五类覆盖了制造企业最核心的品牌、产品、问答与内容信息。' },
+  { question: 'JSON-LD 应该放在哪里？', answer: '放在页面的 head 区域，用 application/ld+json 类型的 script 标签包裹。全站通用信息（如 Organization）可放在公共头组件里注入，页面专属信息（如 Product、FAQ）在具体页面注入。' },
+];
+---
+<GuideLayout {title} {description} {date} {slug} {faq}>
+  <p><strong>制造业网站结构化数据</strong>是用 schema.org 词汇表、以 JSON-LD 格式标注页面信息的方法，让 AI 和搜索引擎能机器可读地理解企业实体、产品参数与问答内容。它是 GEO 技术底座中最直接提升「可提取性」的一环。</p>
+
+  <h2>一、为什么制造业尤其需要结构化数据？</h2>
+  <p>制造业产品的关键信息是参数、型号、材质、认证——这些天然适合结构化表达。如果这些信息只写在图片里或异步加载，AI 很难抓取；用 JSON-LD 明确标注，AI 就能准确提取并在回答中引用。</p>
+
+  <h2>二、五类必备 Schema</h2>
+  <table>
+    <thead><tr><th>Schema 类型</th><th>承载信息</th><th>部署位置</th></tr></thead>
+    <tbody>
+      <tr><td>Organization</td><td>企业名、官网、地址、联系方式</td><td>全站公共头</td></tr>
+      <tr><td>Product</td><td>产品名、型号、参数、价格区间</td><td>产品页</td></tr>
+      <tr><td>FAQPage</td><td>常见问答</td><td>有 FAQ 的页面</td></tr>
+      <tr><td>BreadcrumbList</td><td>页面层级导航</td><td>内页</td></tr>
+      <tr><td>Article</td><td>文章标题、作者、发布日期</td><td>教程/博客页</td></tr>
+    </tbody>
+  </table>
+
+  <h2>三、JSON-LD 写法示例</h2>
+  <h3>3.1 Organization（企业实体）</h3>
+  <p>用 <code>@id</code> 给企业一个稳定标识，其他 Schema 通过 <code>publisher</code> 引用它，形成一致的实体图：</p>
+  <pre><code>{codeOrg}</code></pre>
+
+  <h3>3.2 Product（产品参数）</h3>
+  <p>产品页应把型号、品牌、关键参数写进 <code>additionalProperty</code>，让 AI 能逐项提取：</p>
+  <pre><code>{codeProduct}</code></pre>
+
+  <h3>3.3 FAQPage（问答）</h3>
+  <p>FAQ 区块既要可见（用户能看到），也要用 FAQPage Schema 标注，两者内容需一致：</p>
+  <pre><code>{codeFaq}</code></pre>
+
+  <h2>四、部署检查清单</h2>
+  <ol>
+    <li>用 <code>@graph</code> 组织多个 Schema，用 <code>@id</code> 串联实体。</li>
+    <li>所有参数、资质写进结构化数据，不只在图片里。</li>
+    <li>FAQ 的可见内容与 Schema 内容保持一致。</li>
+    <li>用 Google Rich Results Test 或 Schema 校验工具检查语法。</li>
+    <li>企业名、地址、电话（NAP）全网一致，避免实体混淆。</li>
+  </ol>
+
+  <h2>五、合规提醒</h2>
+  <p>结构化数据必须如实描述页面内容。标注了页面不存在的评价、价格或资质，属于欺骗性结构化数据，可能被搜索引擎惩罚，也会损害 AI 对品牌的信任。更多关于技术底座的配置见<a href="/manufacturing-geo-guide/guides/llms-txt">《llms.txt 配置》</a>。</p>
+</GuideLayout>

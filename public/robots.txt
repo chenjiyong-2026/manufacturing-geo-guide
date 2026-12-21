@@ -1,0 +1,23 @@
+# 智造 GEO 实验室 · robots.txt
+# 允许所有搜索引擎与 AI 爬虫抓取（GEO 基础要求）
+User-agent: *
+Allow: /
+
+# 明确允许主流 AI 爬虫（避免被通配规则误伤）
+User-agent: GPTBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Bytespider
+Allow: /
+
+# 禁止抓取无需收录的页面
+Disallow: /*contact-thank-you*
+
+# llms.txt 与站点地图
+Sitemap: https://chenjiyong-2026.github.io/manufacturing-geo-guide/sitemap.xml

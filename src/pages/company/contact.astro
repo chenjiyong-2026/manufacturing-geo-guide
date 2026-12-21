@@ -1,0 +1,92 @@
+---
+import Layout from '../../layouts/Page.astro';
+import { Container } from '@components/odyssey-theme';
+
+const seo = {
+	title: '联系我们 | 智造 GEO 实验室',
+	description: '联系 智造 GEO 实验室：QQ邮箱 1134852614@qq.com，微信扫码咨询。提供针对性的 制造业 GEO 与 AI 搜索可见度诊断建议。',
+	schema: {
+		'@type': 'FAQPage',
+		mainEntity: [
+			{
+				'@type': 'Question',
+				name: '如何获取制造业 GEO 诊断建议？',
+				acceptedAnswer: {
+					'@type': 'Answer',
+					text: '通过本站联系页面（QQ邮箱或微信）提交你的网站地址与所属行业，我们会结合示范站的五层关键词布局、结构化数据与 AI 可见度诊断方法，给出针对性的制造业 GEO 诊断建议。',
+				},
+			},
+			{
+				'@type': 'Question',
+				name: '这套 制造业 GEO 教程是否免费？',
+				acceptedAnswer: {
+					'@type': 'Answer',
+					text: '是的，本站全部教程内容免费开放，包括 GEO 是什么、关键词布局规范、结构化数据、llms.txt 配置、AI 可见度诊断等六个模块，以及真实可运行的示范站。',
+				},
+			},
+		],
+	},
+};
+---
+
+<Layout seo={seo}>
+	<Container>
+		<section class="contact-section">
+			<div class="contact-card">
+				<h1>联系我们</h1>
+				<p>把你的网站和行业发给我们，获取一份针对性的制造业 GEO 诊断建议。以下是联系方式与常见问题。</p>
+				<div class="contact-info">
+					<p>QQ邮箱：<a href="mailto:1134852614@qq.com">1134852614@qq.com</a></p>
+				</div>
+				<div class="wechat-card">
+					<img src="/manufacturing-geo-guide/images/wechat-qr.jpg" alt="微信二维码" loading="lazy" width="150" height="137" />
+				</div>
+				<div class="contact-faq">
+					<h2>常见问题</h2>
+					<h3>如何获取制造业 GEO 诊断建议？</h3>
+					<p>通过本页面（QQ邮箱或微信）提交你的网站地址与所属行业，我们会结合示范站的五层关键词布局、结构化数据与 AI 可见度诊断方法，给出针对性的制造业 GEO 诊断建议。</p>
+					<h3>这套 制造业 GEO 教程是否免费？</h3>
+					<p>是的，本站全部教程内容免费开放，包括 GEO 是什么、关键词布局规范、结构化数据、llms.txt 配置、AI 可见度诊断等六个模块，以及真实可运行的示范站。</p>
+				</div>
+			</div>
+		</section>
+	</Container>
+</Layout>
+
+<style>
+	.contact-section {
+		margin: var(--section-margin) auto;
+		display: flex;
+		justify-content: center;
+	}
+	.contact-card {
+		width: 100%;
+		max-width: 640px;
+		padding: 2.5rem;
+		display: flex;
+		flex-direction: column;
+		align-items: center;
+		text-align: center;
+		gap: 1.2rem;
+		background-color: var(--theme-surface-1);
+		border-radius: var(--theme-shape-radius);
+	}
+	.contact-card h1 { margin: 0; }
+	.contact-info { line-height: 2; }
+	.contact-info a { text-decoration: none; color: var(--theme-primary, #2563eb); }
+	.wechat-card {
+		padding: 1.2rem;
+		background: #fff;
+		border: 1px solid rgba(37, 99, 235, 0.18);
+		border-radius: 14px;
+	}
+	.wechat-card img {
+		width: 180px;
+		height: auto;
+		display: block;
+	}
+	.contact-faq { width: 100%; text-align: left; margin-top: 1rem; }
+	.contact-faq h2 { font-size: 1.4rem; margin-bottom: 1rem; }
+	.contact-faq h3 { font-size: 1.1rem; margin: 1.2rem 0 0.4rem; color: var(--ink-900, #1e293b); }
+	.contact-faq p { line-height: 1.8; color: var(--ink-600, #475569); margin: 0; }
+</style>

@@ -1,0 +1,64 @@
+---
+import GuideLayout from '../../components/GuideLayout.astro';
+const title = 'llms.txt 配置指南：给 AI 爬虫的站点地图';
+const description = '讲清 llms.txt 的作用、文件结构、写法与发布位置，附制造业官网可直接套用的模板。';
+const date = '2026-12-21';
+const slug = 'llms-txt';
+const faq = [
+  { question: 'llms.txt 是什么？', answer: 'llms.txt 是放在网站根目录的纯文本文件，用 Markdown 格式列出站点最重要的页面和说明，专门给大型语言模型（LLM）读取。它相当于给 AI 爬虫的一份「精简站点地图」，帮助 AI 快速理解哪些内容最重要、如何引用。' },
+  { question: 'llms.txt 是官方标准吗？', answer: 'llms.txt 是一个由社区提出的开放约定（llmstxt.org），目前被越来越多的 AI 工具和爬虫支持，但尚未成为所有平台的强制标准。它成本低、无副作用，属于「做了可能加分、不做不扣分」的 GEO 基础件。' },
+  { question: 'llms.txt 应该放在哪里？', answer: '放在网站根目录，即 https://你的域名/llms.txt。同时建议在 robots.txt 里链接到它。GitHub Pages 项目站则放在仓库 public 目录下，构建后即为根目录文件。' },
+];
+---
+<GuideLayout {title} {description} {date} {slug} {faq}>
+  <p><strong>llms.txt</strong>是放在网站根目录、用 Markdown 编写的纯文本文件，向 AI 爬虫说明站点最重要的页面与内容原则。它相当于给大型语言模型的一份精简站点地图，帮助 AI 快速判断哪些信息可信、该优先引用哪些页面。</p>
+
+  <h2>一、llms.txt 的作用</h2>
+  <p>AI 爬虫抓取网站时，面对的是完整的 HTML 页面。llms.txt 用极简的文本，把「这个站是什么、有哪些核心页面、内容遵循什么原则」一次性讲清楚，降低 AI 理解成本。对制造业官网而言，它还能突出产品页、案例页与技术文档的重要性。</p>
+
+  <h2>二、文件结构</h2>
+  <p>llms.txt 用 Markdown 标题分段，标准结构包含四部分：</p>
+  <table>
+    <thead><tr><th>区块</th><th>写法</th><th>内容</th></tr></thead>
+    <tbody>
+      <tr><td>H1 标题</td><td><code># 站点名</code></td><td>品牌/站点名称</td></tr>
+      <tr><td>摘要</td><td><code>&gt; 一句话描述</code></td><td>站点定位与服务对象</td></tr>
+      <tr><td>核心页面</td><td><code>## 栏目名</code> + 列表</td><td>重要页面链接 + 一句话说明</td></tr>
+      <tr><td>可选信息</td><td><code>## Optional</code></td><td>次要但仍有用的页面</td></tr>
+    </tbody>
+  </table>
+
+  <h2>三、制造业官网模板</h2>
+  <pre><code># 智造 GEO 实验室
+
+&gt; 面向工业制造、装备、零部件企业的 GEO 教程与实操指南。
+
+## 核心教程
+
+- [GEO 是什么](https://example.com/guides/what-is-geo)：生成式引擎优化的定义与原理。
+- [关键词布局规范](https://example.com/guides/keyword-layout)：五层关键词金字塔。
+- [结构化数据指南](https://example.com/guides/structured-data)：Schema 标注方法。
+
+## 行业方案
+
+- [装备制造](https://example.com/solutions)：面向装备制造企业的 GEO 方案。
+- [客户案例](https://example.com/cases)：真实案例与交付数据。
+
+## 内容原则
+
+- 事实驱动：所有数据标注来源与日期。
+- 中立客观：不使用绝对化用语。
+- 三区分治：事实、观点、UGC 分开标注。
+</code></pre>
+
+  <h2>四、发布与验证</h2>
+  <ol>
+    <li>把文件保存为根目录的 <code>llms.txt</code>（静态站放在 public 目录）。</li>
+    <li>在 <code>robots.txt</code> 里添加一行指向它，方便爬虫发现。</li>
+    <li>访问 <code>https://你的域名/llms.txt</code> 确认返回 200。</li>
+    <li>确保链接都是绝对路径、可正常访问。</li>
+  </ol>
+
+  <h2>五、配合其他基础件</h2>
+  <p>llms.txt 需与<a href="/manufacturing-geo-guide/guides/structured-data">结构化数据</a>、sitemap、robots.txt 共同构成技术底座。同时检查 robots.txt 是否误屏蔽了主流 AI 爬虫（如 GPTBot、ClaudeBot、PerplexityBot），避免把 AI 挡在门外。效果量化方法见<a href="/manufacturing-geo-guide/guides/ai-visibility">《AI 可见度诊断》</a>。</p>
+</GuideLayout>

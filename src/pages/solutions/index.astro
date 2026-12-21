@@ -1,0 +1,69 @@
+---
+import Layout from '../../layouts/Page.astro';
+import HeroSection from '../../components/sections/heros/HeroSection.astro';
+import TextSection from '../../components/sections/TextSection.astro';
+
+const B = '/manufacturing-geo-guide';
+const seo = {
+  title: '行业解决方案 | 制造业 GEO 落地场景',
+  description: '按细分行业组织的制造业 GEO 方案：装备制造、零部件加工、原材料、工业自动化，用行业词+场景词布局，覆盖采购决策链。',
+  schema: {
+    '@type': 'FAQPage',
+    mainEntity: [
+      { '@type': 'Question', name: '装备制造企业如何做 GEO？', acceptedAnswer: { '@type': 'Answer', text: '装备制造企业应重点布局型号词与参数内容，围绕「怎么选」「哪家稳定」等采购提问，用 Product 结构化数据标注设备参数，让 AI 能准确提取并引用。' } },
+      { '@type': 'Question', name: '零部件加工厂怎么提升 AI 搜索可见度？', acceptedAnswer: { '@type': 'Answer', text: '零部件加工厂应使用工艺词与场景词覆盖长尾提问，如「小批量零件加工找谁」，并补全真实案例与交付数据，建立可信信源。' } },
+      { '@type': 'Question', name: '不同行业的 GEO 方法通用吗？', acceptedAnswer: { '@type': 'Answer', text: '方法框架通用——都用五层关键词金字塔、结构化数据与 AI 可见度诊断；差异在关键词选择，需按行业采购术语定制行业词与场景词。' } },
+    ],
+  },
+};
+
+const solutions = [
+  { name: '装备制造 GEO 方案', desc: '针对数控机床、加工中心、自动化产线企业，用型号词与参数内容覆盖「怎么选」「哪家稳定」等采购提问。', keywords: '数控机床 GEO、加工中心厂家 AI 推荐' },
+  { name: '零部件加工 GEO 方案', desc: '面向精密零件、结构件加工厂，用工艺词与场景词覆盖「小批量加工找谁」「钛合金加工用什么设备」等长尾。', keywords: '精密零件加工 GEO、零部件厂 AI 曝光' },
+  { name: '原材料 GEO 方案', desc: '针对钢材、合金、工程塑料等原材料企业，用材质参数与认证资质建立可信信源，让 AI 准确描述产品。', keywords: '特种钢厂家 GEO、原材料 AI 搜索' },
+  { name: '工业自动化 GEO 方案', desc: '面向伺服、PLC、传感器企业，用技术定义与对比内容覆盖工程师选型提问，建立专业权威形象。', keywords: '伺服电机 GEO、工业自动化 AI 引用' },
+];
+---
+
+<Layout {seo}>
+  <HeroSection>
+    <div slot="text-container">
+      <h1>制造业 GEO 行业方案</h1>
+      <p>GEO 落地到制造业，关键是用行业词与场景词覆盖采购提问。下面按四类细分行业，给出关键词布局与内容重点。</p>
+    </div>
+    <picture slot="image-container">
+      <img src={`${B}/assets/images/home/classic-hero.svg`} alt="制造业 GEO 行业方案" width="1200" height="800" />
+    </picture>
+  </HeroSection>
+
+  <TextSection>
+    <h2>细分行业方案</h2>
+    <div class="solution-list">
+      {solutions.map((s) => (
+        <article class="solution-card">
+          <h3>{s.name}</h3>
+          <p>{s.desc}</p>
+          <p class="kw"><strong>重点关键词：</strong>{s.keywords}</p>
+        </article>
+      ))}
+    </div>
+    <h2>常见问题</h2>
+    <h3>装备制造企业如何做 GEO？</h3>
+    <p>装备制造企业应重点布局型号词与参数内容，围绕「怎么选」「哪家稳定」等采购提问，用 Product 结构化数据标注设备参数，让 AI 能准确提取并引用。</p>
+    <h3>零部件加工厂怎么提升 AI 搜索可见度？</h3>
+    <p>零部件加工厂应使用工艺词与场景词覆盖长尾提问，如「小批量零件加工找谁」，并补全真实案例与交付数据，建立可信信源。</p>
+    <h3>不同行业的 GEO 方法通用吗？</h3>
+    <p>方法框架通用——都用五层关键词金字塔、结构化数据与 AI 可见度诊断；差异在关键词选择，需按行业采购术语定制行业词与场景词。</p>
+
+    <h2>方案背后的通用方法</h2>
+    <p>无论哪个细分行业，GEO 落地都遵循同一套方法：先用<a href={`${B}/guides/keyword-layout`}>五层关键词金字塔</a>确定布局，再用<a href={`${B}/guides/structured-data`}>结构化数据</a>标注实体，最后用<a href={`${B}/guides/ai-visibility`}>AI 可见度诊断</a>量化效果。</p>
+  </TextSection>
+</Layout>
+
+<style>
+  .solution-list { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1rem; margin-top: 1.5rem; }
+  .solution-card { padding: 1.5rem; border: var(--border-subtle); border-radius: var(--theme-shape-radius); background: #fff; box-shadow: var(--shadow-xs); }
+  .solution-card h3 { margin-top: 0; }
+  .solution-card .kw { font-size: var(--font-size-sm); color: var(--ink-500); }
+  @media (max-width: 768px) { .solution-list { grid-template-columns: 1fr; } }
+</style>

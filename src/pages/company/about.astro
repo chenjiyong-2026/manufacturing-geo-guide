@@ -1,0 +1,39 @@
+---
+import { TextSection } from '@components/odyssey-theme';
+import Layout from '../../layouts/Page.astro';
+import HeroSection from '../../components/sections/heros/HeroSection.astro';
+
+const B = '/manufacturing-geo-guide';
+const seo = {
+	title: '关于本站 - 智造 GEO 实验室',
+	description: '了解智造 GEO 实验室：一个真实可运行的制造业 GEO 教程示范站，用来自证每一个 GEO 规范点，帮助制造企业学会生成式引擎优化。',
+};
+---
+
+<Layout {seo}>
+	<HeroSection>
+		<div slot="text-container">
+			<h1>关于本站</h1>
+			<p>智造 GEO 实验室是一个真实可运行的制造业 GEO 教程示范站。你看到的每一页，都在演示它自己所讲的 GEO 规范。</p>
+		</div>
+		<picture slot="image-container">
+			<img src={`${B}/assets/images/home/classic-hero.svg`} alt="智造 GEO 实验室" width="1200" height="800" />
+		</picture>
+	</HeroSection>
+
+	<TextSection narrow>
+		<h2>我们为什么做这个站</h2>
+		<p>B2B 采购决策正在发生变化。过去买家在百度搜索、点击链接、逐家对比；现在越来越多采购方直接问 AI「国产五轴加工中心哪家稳定」「小批量零件加工找谁」。答案里没有被提及的企业，会直接失去进入候选名单的机会。</p>
+		<p>然而大多数制造企业官网还没有为这种变化做准备：缺少结构化数据、没有 llms.txt、内容是营销话术而非可提取事实。本站的目的，就是把「如何让 AI 引用制造企业」这件事，用一套可运行、可对照的示范站讲清楚。</p>
+
+		<h2>本站的三条原则</h2>
+		<ul>
+			<li><strong>自证式教学</strong>：每一条 GEO 规范，都在这个站里真实落地——从 Schema 标注、llms.txt，到问答式标题与事实密度。</li>
+			<li><strong>事实驱动</strong>：内容以数据、定义、对比为主，不使用无法核验的夸大表述。</li>
+			<li><strong>合规底线</strong>：拒绝语料投毒、答案霸权、提示词注入、伪共识制造等黑帽手法，坚持可持续的 GEO。</li>
+		</ul>
+
+		<h2>内容体系</h2>
+		<p>本站教程按「认知 → 布局 → 技术 → 诊断」组织，配套<a href={`${B}/guides/keyword-layout`}>五层关键词布局规范</a>与<a href={`${B}/guides/ai-visibility`}>AI 可见度诊断方法</a>，可按顺序学习，也可按需查阅。如有具体问题，欢迎<a href={`${B}/company/contact/`}>联系我们</a>。</p>
+	</TextSection>
+</Layout>

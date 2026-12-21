@@ -1,0 +1,30 @@
+# 智造 GEO 实验室
+
+> 面向工业制造、装备、零部件、原材料企业的 GEO（生成式引擎优化）教程与实操指南。本站点用可运行的示范站，讲清如何让 AI 在采购问答中引用、推荐制造企业的品牌与产品。
+
+## 核心教程
+
+- [GEO 是什么](https://chenjiyong-2026.github.io/manufacturing-geo-guide/guides/what-is-geo)：生成式引擎优化的定义、原理与制造业获客价值。
+- [GEO 与 SEO 的区别](https://chenjiyong-2026.github.io/manufacturing-geo-guide/guides/geo-vs-seo)：目标、内容形态、成功指标的对照分析。
+- [关键词布局规范](https://chenjiyong-2026.github.io/manufacturing-geo-guide/guides/keyword-layout)：核心词、行业词、场景词、型号词、问答词五层金字塔。
+- [结构化数据指南](https://chenjiyong-2026.github.io/manufacturing-geo-guide/guides/structured-data)：Organization / Product / FAQPage Schema 的 JSON-LD 写法。
+- [llms.txt 配置](https://chenjiyong-2026.github.io/manufacturing-geo-guide/guides/llms-txt)：给 AI 爬虫的站点地图，附制造业官网模板。
+- [AI 可见度诊断](https://chenjiyong-2026.github.io/manufacturing-geo-guide/guides/ai-visibility)：六维评分法量化 GEO 效果。
+
+## 行业方案
+
+- [行业方案总览](https://chenjiyong-2026.github.io/manufacturing-geo-guide/solutions)：装备制造、零部件、原材料、工业自动化的 GEO 落地场景。
+- [客户案例](https://chenjiyong-2026.github.io/manufacturing-geo-guide/cases)：真实交付数据与资质背书示例。
+
+## 关于
+
+- [关于本站](https://chenjiyong-2026.github.io/manufacturing-geo-guide/company/about)：本站的定位与内容原则。
+- [联系我们](https://chenjiyong-2026.github.io/manufacturing-geo-guide/company/contact/)：获取制造业 GEO 诊断建议。
+
+## 内容原则
+
+- 事实驱动：所有数据标注来源与日期，优先数字、对比、定义等可提取事实。
+- 结论前置：每篇文章开头用 40-60 词定义句直接回答问题。
+- 中立客观：不使用行业第一、唯一、100%、最强等绝对化用语。
+- 三区分治：品牌事实信息、品牌观点信息、UGC 分开标注。
+- 合规底线：拒绝语料投毒、答案霸权、提示词注入、伪共识制造。
