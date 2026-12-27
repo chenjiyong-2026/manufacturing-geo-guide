@@ -13,6 +13,7 @@
 - [数控机床 GEO 实操](https://chenjiyong-2026.github.io/manufacturing-geo-guide/guides/cnc-machine-tool-geo)：加工中心产品页的参数字段、选型问答与工艺问答布局规范。
 - [零部件 GEO 指南](https://chenjiyong-2026.github.io/manufacturing-geo-guide/guides/precision-parts-geo)：精密零部件的材质参数、IT 公差等级与阳极氧化膜厚问答布局。
 - [原材料 GEO 实操](https://chenjiyong-2026.github.io/manufacturing-geo-guide/guides/raw-material-geo)：模具钢牌号成分、GB/T 1299-2025 标准版本、H13 热处理硬度与压铸模具钢选型问答布局。
+- [工业自动化 GEO 实操](https://chenjiyong-2026.github.io/manufacturing-geo-guide/guides/industrial-robot-geo)：六轴机器人 IRB 2600-12/1.65 参数、GB/T 12642-2013 精度试验、GB/T 4208-2017 防护等级与搬运码垛选型问答布局。
 
 ## 行业方案
 

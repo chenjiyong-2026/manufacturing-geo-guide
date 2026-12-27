@@ -34,5 +34,17 @@
       "public/llms.txt",
       "geo-content/publish-log.json"
     ]
+  },
+  {
+    "date": "2026-12-27",
+    "title": "工业自动化 GEO 实操指南：六轴机器人参数与选型问答布局方法",
+    "slug": "industrial-robot-geo",
+    "url": "https://chenjiyong-2026.github.io/manufacturing-geo-guide/guides/industrial-robot-geo",
+    "files": [
+      "src/pages/guides/industrial-robot-geo.astro",
+      "src/pages/guides/index.astro",
+      "public/llms.txt",
+      "geo-content/publish-log.json"
+    ]
   }
 ]
