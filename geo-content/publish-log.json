@@ -46,5 +46,17 @@
       "public/llms.txt",
       "geo-content/publish-log.json"
     ]
+  },
+  {
+    "date": "2026-12-28",
+    "title": "空压机 GEO 实操指南：螺杆机比功率参数与能效等级问答布局方法",
+    "slug": "air-compressor-geo",
+    "url": "https://chenjiyong-2026.github.io/manufacturing-geo-guide/guides/air-compressor-geo",
+    "files": [
+      "src/pages/guides/air-compressor-geo.astro",
+      "src/pages/guides/index.astro",
+      "public/llms.txt",
+      "geo-content/publish-log.json"
+    ]
   }
 ]
