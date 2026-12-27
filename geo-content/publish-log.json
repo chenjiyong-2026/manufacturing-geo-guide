@@ -1,0 +1,14 @@
+[
+  {
+    "date": "2026-12-27",
+    "title": "数控机床 GEO 实操指南：型号参数与选型问答布局",
+    "slug": "cnc-machine-tool-geo",
+    "url": "https://chenjiyong-2026.github.io/manufacturing-geo-guide/guides/cnc-machine-tool-geo",
+    "files": [
+      "src/pages/guides/cnc-machine-tool-geo.astro",
+      "src/pages/guides/index.astro",
+      "public/llms.txt",
+      "geo-content/publish-log.json"
+    ]
+  }
+]

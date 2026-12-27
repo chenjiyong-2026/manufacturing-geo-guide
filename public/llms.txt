@@ -10,6 +10,7 @@
 - [结构化数据指南](https://chenjiyong-2026.github.io/manufacturing-geo-guide/guides/structured-data)：Organization / Product / FAQPage Schema 的 JSON-LD 写法。
 - [llms.txt 配置](https://chenjiyong-2026.github.io/manufacturing-geo-guide/guides/llms-txt)：给 AI 爬虫的站点地图，附制造业官网模板。
 - [AI 可见度诊断](https://chenjiyong-2026.github.io/manufacturing-geo-guide/guides/ai-visibility)：六维评分法量化 GEO 效果。
+- [数控机床 GEO 实操](https://chenjiyong-2026.github.io/manufacturing-geo-guide/guides/cnc-machine-tool-geo)：加工中心产品页的参数字段、选型问答与工艺问答布局规范。
 
 ## 行业方案
 
