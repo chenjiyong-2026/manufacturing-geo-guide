@@ -10,5 +10,17 @@
       "public/llms.txt",
       "geo-content/publish-log.json"
     ]
+  },
+  {
+    "date": "2026-12-27",
+    "title": "零部件 GEO 指南：材质参数与加工精度问答布局",
+    "slug": "precision-parts-geo",
+    "url": "https://chenjiyong-2026.github.io/manufacturing-geo-guide/guides/precision-parts-geo",
+    "files": [
+      "src/pages/guides/precision-parts-geo.astro",
+      "src/pages/guides/index.astro",
+      "public/llms.txt",
+      "geo-content/publish-log.json"
+    ]
   }
 ]
