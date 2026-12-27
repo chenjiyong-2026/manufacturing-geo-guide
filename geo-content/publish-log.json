@@ -58,5 +58,17 @@
       "public/llms.txt",
       "geo-content/publish-log.json"
     ]
+  },
+  {
+    "date": "2026-12-28",
+    "title": "轴承 GEO 实操指南：6205 型号参数与精度游隙问答布局",
+    "slug": "bearing-geo",
+    "url": "https://chenjiyong-2026.github.io/manufacturing-geo-guide/guides/bearing-geo",
+    "files": [
+      "src/pages/guides/bearing-geo.astro",
+      "src/pages/guides/index.astro",
+      "public/llms.txt",
+      "geo-content/publish-log.json"
+    ]
   }
 ]

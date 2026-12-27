@@ -15,6 +15,7 @@
 - [原材料 GEO 实操](https://chenjiyong-2026.github.io/manufacturing-geo-guide/guides/raw-material-geo)：模具钢牌号成分、GB/T 1299-2025 标准版本、H13 热处理硬度与压铸模具钢选型问答布局。
 - [工业自动化 GEO 实操](https://chenjiyong-2026.github.io/manufacturing-geo-guide/guides/industrial-robot-geo)：六轴机器人 IRB 2600-12/1.65 参数、GB/T 12642-2013 精度试验、GB/T 4208-2017 防护等级与搬运码垛选型问答布局。
 - [空压机 GEO 实操](https://chenjiyong-2026.github.io/manufacturing-geo-guide/guides/air-compressor-geo)：螺杆空压机 GB 19153-2019 比功率与能效等级、GA 75+ 官方参数与单位换算、GB/T 13277.1-2023 净化等级与选型问答布局。
+- [轴承 GEO 实操](https://chenjiyong-2026.github.io/manufacturing-geo-guide/guides/bearing-geo)：6205 深沟球轴承尺寸与 SKF 官方载荷参数、GB/T 307.1-2017 精度等级公差、GB/T 4604.1-2012 游隙与 GB/T 6391-2010 寿命算例的问答布局。
 
 ## 行业方案
 
