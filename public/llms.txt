@@ -17,6 +17,7 @@
 - [空压机 GEO 实操](https://chenjiyong-2026.github.io/manufacturing-geo-guide/guides/air-compressor-geo)：螺杆空压机 GB 19153-2019 比功率与能效等级、GA 75+ 官方参数与单位换算、GB/T 13277.1-2023 净化等级与选型问答布局。
 - [轴承 GEO 实操](https://chenjiyong-2026.github.io/manufacturing-geo-guide/guides/bearing-geo)：6205 深沟球轴承尺寸与 SKF 官方载荷参数、GB/T 307.1-2017 精度等级公差、GB/T 4604.1-2012 游隙与 GB/T 6391-2010 寿命算例的问答布局。
 - [伺服电机 GEO 实操](https://chenjiyong-2026.github.io/manufacturing-geo-guide/guides/servo-motor-geo)：SGM7J-04A7A6S 官方参数、GB/T 16439-2024 测试定义、400W 功率转矩换算、惯量校核与 24 位编码器精度问答布局。
+- [减速机 GEO 实操](https://chenjiyong-2026.github.io/manufacturing-geo-guide/guides/gear-reducer-geo)：Neugart PLE060 官方参数与样本版本差异、速比扭矩与惯量折算算例、GB/T 35089-2018 回差定义与 arcmin 换算、谐波与摆线针轮标准对照及选型问答布局。
 
 ## 行业方案
 

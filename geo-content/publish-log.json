@@ -82,5 +82,17 @@
       "public/llms.txt",
       "geo-content/publish-log.json"
     ]
+  },
+  {
+    "date": "2026-12-28",
+    "title": "减速机 GEO 实操指南：PLE060 参数与选型计算问答布局",
+    "slug": "gear-reducer-geo",
+    "url": "https://chenjiyong-2026.github.io/manufacturing-geo-guide/guides/gear-reducer-geo",
+    "files": [
+      "src/pages/guides/gear-reducer-geo.astro",
+      "src/pages/guides/index.astro",
+      "public/llms.txt",
+      "geo-content/publish-log.json"
+    ]
   }
 ]
