@@ -94,5 +94,17 @@
       "public/llms.txt",
       "geo-content/publish-log.json"
     ]
+  },
+  {
+    "date": "2026-12-28",
+    "title": "注塑机 GEO 实操指南：MA1600III 参数与锁模力选型问答布局",
+    "slug": "injection-molding-machine-geo",
+    "url": "https://chenjiyong-2026.github.io/manufacturing-geo-guide/guides/injection-molding-machine-geo",
+    "files": [
+      "src/pages/guides/injection-molding-machine-geo.astro",
+      "src/pages/guides/index.astro",
+      "public/llms.txt",
+      "geo-content/publish-log.json"
+    ]
   }
 ]
