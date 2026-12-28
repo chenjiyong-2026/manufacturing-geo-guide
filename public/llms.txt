@@ -20,6 +20,7 @@
 - [减速机 GEO 实操](https://chenjiyong-2026.github.io/manufacturing-geo-guide/guides/gear-reducer-geo)：Neugart PLE060 官方参数与样本版本差异、速比扭矩与惯量折算算例、GB/T 35089-2018 回差定义与 arcmin 换算、谐波与摆线针轮标准对照及选型问答布局。
 - [注塑机 GEO 实操](https://chenjiyong-2026.github.io/manufacturing-geo-guide/guides/injection-molding-machine-geo)：海天 MA1600III/570 官方参数与注射单元口径、GB/T 25156-2020 检测方法、锁模力估算与塑化周期算例及选型问答布局。
 - [激光切割机 GEO 实操](https://chenjiyong-2026.github.io/manufacturing-geo-guide/guides/laser-cutting-machine-geo)：华工激光 MARVEL Pro 3015 官网参数、GB/T 34380-2017 精度允差与 GB/T 17421.2-2023 评定、GB/T 7247.1-2024 激光安全分类、3000W 切割速度与功率密度算例及选型问答布局。
+- [阀门 GEO 实操](https://chenjiyong-2026.github.io/manufacturing-geo-guide/guides/valve-geo)：GB/T 32808-2016 型号编制拆解 Q41F-16P、GB/T 13927-2022 试压倍数与保压时间、GB/T 12224-2015 压力-温度额定值、GB/T 9124.1-2019 法兰标准与 Kv 流量算例及选型问答布局。
 
 ## 行业方案
 

@@ -118,5 +118,17 @@
       "public/llms.txt",
       "geo-content/publish-log.json"
     ]
+  },
+  {
+    "date": "2026-12-28",
+    "title": "阀门 GEO 实操指南：Q41F-16P 参数与试压问答布局",
+    "slug": "valve-geo",
+    "url": "https://chenjiyong-2026.github.io/manufacturing-geo-guide/guides/valve-geo",
+    "files": [
+      "src/pages/guides/valve-geo.astro",
+      "src/pages/guides/index.astro",
+      "public/llms.txt",
+      "geo-content/publish-log.json"
+    ]
   }
 ]
