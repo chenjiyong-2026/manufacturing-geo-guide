@@ -22,6 +22,8 @@
 - [激光切割机 GEO 实操](https://chenjiyong-2026.github.io/manufacturing-geo-guide/guides/laser-cutting-machine-geo)：华工激光 MARVEL Pro 3015 官网参数、GB/T 34380-2017 精度允差与 GB/T 17421.2-2023 评定、GB/T 7247.1-2024 激光安全分类、3000W 切割速度与功率密度算例及选型问答布局。
 - [阀门 GEO 实操](https://chenjiyong-2026.github.io/manufacturing-geo-guide/guides/valve-geo)：GB/T 32808-2016 型号编制拆解 Q41F-16P、GB/T 13927-2022 试压倍数与保压时间、GB/T 12224-2015 压力-温度额定值、GB/T 9124.1-2019 法兰标准与 Kv 流量算例及选型问答布局。
 
+- [工业泵 GEO 实操](https://chenjiyong-2026.github.io/manufacturing-geo-guide/guides/pump-geo)：IS100-80-160 标记与设计点参数、GB/T 3216-2016 验收等级、GB/T 13006-2013 的 NPSH3 与 NPSHa 算例、GB 19762-2025 能效新规及选型问答布局。
+
 ## 行业方案
 
 - [行业方案总览](https://chenjiyong-2026.github.io/manufacturing-geo-guide/solutions)：装备制造、零部件、原材料、工业自动化的 GEO 落地场景。

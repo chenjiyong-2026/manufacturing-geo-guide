@@ -130,5 +130,17 @@
       "public/llms.txt",
       "geo-content/publish-log.json"
     ]
+  },
+  {
+    "date": "2026-12-28",
+    "title": "工业泵 GEO 实操指南：IS100-80-160 参数与汽蚀余量问答布局",
+    "slug": "pump-geo",
+    "url": "https://chenjiyong-2026.github.io/manufacturing-geo-guide/guides/pump-geo",
+    "files": [
+      "src/pages/guides/pump-geo.astro",
+      "src/pages/guides/index.astro",
+      "public/llms.txt",
+      "geo-content/publish-log.json"
+    ]
   }
 ]
