@@ -23,6 +23,7 @@
 - [阀门 GEO 实操](https://chenjiyong-2026.github.io/manufacturing-geo-guide/guides/valve-geo)：GB/T 32808-2016 型号编制拆解 Q41F-16P、GB/T 13927-2022 试压倍数与保压时间、GB/T 12224-2015 压力-温度额定值、GB/T 9124.1-2019 法兰标准与 Kv 流量算例及选型问答布局。
 
 - [工业泵 GEO 实操](https://chenjiyong-2026.github.io/manufacturing-geo-guide/guides/pump-geo)：IS100-80-160 标记与设计点参数、GB/T 3216-2016 验收等级、GB/T 13006-2013 的 NPSH3 与 NPSHa 算例、GB 19762-2025 能效新规及选型问答布局。
+- [紧固件 GEO 实操](https://chenjiyong-2026.github.io/manufacturing-geo-guide/guides/fastener-geo)：GB/T 3098.1-2010 的 8.8/10.9/12.9 级性能表、M12×60 8.8 级螺栓应力截面积与最小拉力载荷、拧紧扭矩算例、GB/T 1231-2024 高强度连接副扭矩系数及 2026 年换版标准清单。
 
 ## 行业方案
 

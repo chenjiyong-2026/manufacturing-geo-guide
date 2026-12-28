@@ -142,5 +142,17 @@
       "public/llms.txt",
       "geo-content/publish-log.json"
     ]
+  },
+  {
+    "date": "2026-12-28",
+    "title": "紧固件 GEO 实操指南：M12 8.8 级螺栓参数与扭矩问答布局",
+    "slug": "fastener-geo",
+    "url": "https://chenjiyong-2026.github.io/manufacturing-geo-guide/guides/fastener-geo",
+    "files": [
+      "src/pages/guides/fastener-geo.astro",
+      "src/pages/guides/index.astro",
+      "public/llms.txt",
+      "geo-content/publish-log.json"
+    ]
   }
 ]
